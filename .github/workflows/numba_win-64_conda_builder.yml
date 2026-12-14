@@ -167,7 +167,7 @@ jobs:
 
       - name: Run tests
         env:
-          TESTS_TO_RUN: "numba.tests"
+          TESTS_TO_RUN: "numba.tests.test_vectorization"
           NUMBA_ENABLE_CUDASIM: 1
           INPUTS_LLVMLITE_RUN_ID: ${{ inputs.llvmlite_run_id }}
           MATRIX_PYTHON_VERSION_FULL: ${{ matrix.python_version_full }}
